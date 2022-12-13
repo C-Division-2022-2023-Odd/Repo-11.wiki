@@ -16,3 +16,4 @@ Education chatbots are conversational bots used by EdTech companies, universitie
 |11|What action do you prefer|Takes voice input and shows on display|Function|
 |12|Do you want to get alert when bot detect the shape|Yes|Function|
 |13| Should the bot be operated wire or wireless?|Wireless|Objective|
+
