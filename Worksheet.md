@@ -1,1 +1,0 @@
-[click](https://docs.google.com/spreadsheets/d/1qGyWl24qayYWRbjwWQ2E4mlDaNBw-qqi/edit?usp=sharing&ouid=109916825139188830781&rtpof=true&sd=true)
